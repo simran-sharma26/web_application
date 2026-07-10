@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Web Application</title>
+    <link rel="stylesheet" href="task.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">MyWebsite</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button id="menu-btn">☰</button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to My Web App</h1>
+            <p>
+                A responsive and interactive website built using HTML, CSS, and JavaScript.
+                This project demonstrates modern UI design, responsiveness, and dynamic functionality.
+            </p>
+            <button id="explore-btn">Explore More</button>
+        </div>
+    </section>
+
+    <!-- Features / Cards Section -->
+    <section id="features" class="features">
+        <h2>Our Features</h2>
+        <div class="card-container">
+
+            <div class="card">
+                <h3>Fast Performance</h3>
+                <p>
+                    Optimized web app for smooth user experience and quick loading speed.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Responsive Design</h3>
+                <p>
+                    Works perfectly on desktop, tablet, and mobile devices.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Interactive UI</h3>
+                <p>
+                    JavaScript-powered functionality for better engagement and usability.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>User Friendly</h3>
+                <p>
+                    Clean layout and simple navigation for an easy browsing experience.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-content">
+            <h2>About This Project</h2>
+            <p>
+                This is a final capstone project developed as part of a web development task.
+                It combines HTML for structure, CSS for styling, and JavaScript for dynamic behavior.
+                The aim is to build a complete web application with proper layout, responsiveness,
+                and user interaction.
+            </p>
+        </div>
+    </section>
+
+    <!-- Services / Product Listing -->
+    <section class="services">
+        <h2>Our Services</h2>
+        <div class="service-boxes">
+
+            <div class="service-box">
+                <h3>Web Design</h3>
+                <p>Beautiful and modern website designs for all devices.</p>
+            </div>
+
+            <div class="service-box">
+                <h3>Frontend Development</h3>
+                <p>Interactive user interfaces using HTML, CSS, and JavaScript.</p>
+            </div>
+
+            <div class="service-box">
+                <h3>Responsive Layout</h3>
+                <p>Layouts that adapt smoothly to mobile, tablet, and desktop screens.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Enter your name" required>
+            <input type="email" id="email" placeholder="Enter your email" required>
+            <textarea id="message" rows="5" placeholder="Enter your message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+        <p id="form-message"></p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 MyWebsite | All Rights Reserved</p>
+    </footer>
+
+    <script src="task.js"></script>
+</body>
+</html>
